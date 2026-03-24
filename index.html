@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NextFit — Trouve ton programme idéal</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts : Bebas Neue pour les titres, DM Sans pour le texte -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- =============================================
+       ÉCRAN 1 : PAGE D'ACCUEIL (hero)
+  ============================================== -->
+  <section id="screen-home" class="screen active">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="logo">NF</div>
+      <span class="badge">NEXTFIT</span>
+      <h1 class="hero-title">Trouve ton programme<br/>de musculation <em>idéal</em></h1>
+      <p class="hero-sub">Réponds à quelques questions et découvre le programme<br/>taillé exactement pour toi.</p>
+      <button class="btn-primary" id="btn-start">
+        Trouver mon programme
+        <span class="btn-arrow">→</span>
+      </button>
+      <p class="hero-note">✓ Gratuit &nbsp;·&nbsp; ✓ 2 minutes &nbsp;·&nbsp; ✓ Résultat immédiat</p>
+    </div>
+  </section>
+
+  <!-- =============================================
+       ÉCRAN 2 : QUIZ
+       Les questions sont injectées dynamiquement
+       par script.js
+  ============================================== -->
+  <section id="screen-quiz" class="screen">
+    <!-- Barre de progression en haut -->
+    <div class="progress-bar-wrapper">
+      <div class="progress-bar-track">
+        <div class="progress-bar-fill" id="progress-fill"></div>
+      </div>
+      <span class="progress-label" id="progress-label">1 / 4</span>
+    </div>
+
+    <!-- Bouton retour -->
+    <button class="btn-back" id="btn-back">← Retour</button>
+
+    <!-- Zone où s'affiche la question courante -->
+    <div class="quiz-container" id="quiz-container">
+      <!-- Injecté par script.js -->
+    </div>
+  </section>
+
+  <!-- =============================================
+       ÉCRAN 3 : RÉSULTAT
+  ============================================== -->
+  <section id="screen-result" class="screen">
+    <div class="result-wrapper" id="result-wrapper">
+      <!-- Injecté par script.js après calcul du programme -->
+    </div>
+  </section>
+
+  <!-- =============================================
+       ÉCRAN : AUCUN RÉSULTAT (fallback)
+  ============================================== -->
+  <section id="screen-noresult" class="screen">
+    <div class="noresult-wrapper">
+      <div class="noresult-icon">🤔</div>
+      <h2>Aucun programme trouvé</h2>
+      <p>Cette combinaison de critères n'est pas encore disponible dans notre bibliothèque.<br/>Essaie une autre combinaison !</p>
+      <button class="btn-primary" id="btn-retry">Recommencer le quiz</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
